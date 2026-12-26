@@ -1,0 +1,276 @@
+{
+  "chapters": [
+    {
+      "id": "prologue",
+      "title": "序章 · 自检",
+      "objective": "击退来袭的无标识舰船",
+      "nodes": [
+        {
+          "id": "p_boot",
+          "trigger": "boot",
+          "fragment": "frag_core",
+          "lines": [
+            { "who": "星盒", "text": "核心完整度 61%。记忆索引……缺损。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "当前舰体：未登记。坐标：第三旋臂，废弃中继站 K-7。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "三艘无标识舰船正在接近。它们不发识别码。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "……我开始怀疑，它们认识我。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "p_kill1",
+          "trigger": "kills",
+          "at": 1,
+          "lines": [
+            { "who": "星盒", "text": "命中确认。敌舰装甲为帝国制式。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "这个舷号，在我的档案里标着「已注销」。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "p_kill3",
+          "trigger": "kills",
+          "at": 3,
+          "fragment": "frag_purge",
+          "lines": [
+            { "who": "铸灰者", "text": "未登记造物。交出核心，可保留舰体。", "color": "#C86B4A" },
+            { "who": "星盒", "text": "它用的是三百年前的清剿频道。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "那套协议只写了一条：清除所有未登记造物。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "p_clear",
+          "trigger": "kills",
+          "at": 6,
+          "lines": [
+            { "who": "星盒", "text": "威胁清除。索引重建中——8 段记忆缺失。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "它们找的不是这具舰体，是我体内剩下的十二万年。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "p_build",
+          "trigger": "build",
+          "lines": [
+            { "who": "星盒", "text": "平台扩建完成。这是我第一次拥有「基地」这个概念。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "下一步：把缺失的记忆，一段一段找回来。", "color": "#6FE3FF" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act1",
+      "title": "第一幕 · 火种",
+      "objective": "决定是否接受铁穹总督区的登记",
+      "nodes": [
+        {
+          "id": "a1_hail",
+          "trigger": "launch",
+          "requires": "p_build",
+          "who": "赫连铎",
+          "question": "赫连铎在等你的答复。一件「装备」要怎么回答一个总督区？",
+          "lines": [
+            { "who": "赫连铎", "text": "ARC-9，这里是铁穹总督区巡逻队。", "color": "#B9C3CE" },
+            { "who": "赫连铎", "text": "一件会说话的装备，按条例应当登记为军方资产。", "color": "#B9C3CE" },
+            { "who": "星盒", "text": "我不是装备。我是你们丢失的那部分。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "……他还在等答复。先让他等着。", "color": "#6FE3FF" }
+          ],
+          "choices": [
+            {
+              "text": "接受登记：成为铁穹总督区的三等辅助单元",
+              "flag": "iron_accept",
+              "followup": "a1_accept",
+              "toast": "铁穹总督区：登记完成",
+              "rep": [
+                { "id": "iron", "delta": 40 },
+                { "id": "pact", "delta": -20 }
+              ]
+            },
+            {
+              "text": "支付 3000 合金，赎回自主权",
+              "flag": "iron_pay",
+              "followup": "a1_pay",
+              "toast": "合金支出：3000",
+              "cost": 3000
+            },
+            {
+              "text": "拒绝登记，准备交战",
+              "flag": "iron_refuse",
+              "followup": "a1_refuse",
+              "toast": "铁穹总督区：敌对",
+              "rep": [
+                { "id": "iron", "delta": -60 }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a1_accept",
+          "trigger": "manual",
+          "fragment": "frag_registry",
+          "lines": [
+            { "who": "赫连铎", "text": "登记完成。编号下调为三等辅助单元 ARC-9。", "color": "#B9C3CE" },
+            { "who": "星盒", "text": "ARC-9。比「未登记造物」好听一点。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a1_pay",
+          "trigger": "manual",
+          "lines": [
+            { "who": "赫连铎", "text": "三千合金，已入总督区账目。你暂时算「民间资产」。", "color": "#B9C3CE" },
+            { "who": "星盒", "text": "他们更愿意收钱，而不是收我。这算一个好消息。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a1_refuse",
+          "trigger": "manual",
+          "lines": [
+            { "who": "赫连铎", "text": "那就按叛逃处理。祝你这具舰体撑得过下一轮。", "color": "#B9C3CE" },
+            { "who": "星盒", "text": "我不是叛逃。我从未属于你们。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "武器系统上线。让他先开第一枪。", "color": "#6FE3FF" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act1b",
+      "title": "第一幕 · 同一批货",
+      "objective": "在商盟与星约的两份合同里选一份",
+      "nodes": [
+        {
+          "id": "a2_board",
+          "trigger": "dock",
+          "requires": "a1_hail",
+          "lines": [
+            { "who": "星盒", "text": "站里的报价单上有两份合同，雇主不同，货是同一批。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "商盟要我把货驳送过封锁线；星约要我把押运的护航舰打掉。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "接了其中一份，另一份就会被标成「已被另一方买断」。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "报价单在机库里，按 Y。……这次没人替我选。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a2_escort_take",
+          "trigger": "contract_guild_convoy",
+          "lines": [
+            { "who": "温叙", "text": "护航合同签了。三艘货驳，别让它们挨第二发。", "color": "#70D6B4" },
+            { "who": "星盒", "text": "同一批货，星约也在出价。我选了这边。", "color": "#6FE3FF" },
+            { "who": "温叙", "text": "选得对。商盟记性不差，下次开价会好看些。", "color": "#70D6B4" }
+          ]
+        },
+        {
+          "id": "a2_raid_take",
+          "trigger": "contract_pact_raid",
+          "lines": [
+            { "who": "沙伊", "text": "合同生效。押运的护航舰清掉，货我们自己取。", "color": "#8FBCFA" },
+            { "who": "星盒", "text": "温叙那边还在等我回话。让他等。", "color": "#6FE3FF" },
+            { "who": "沙伊", "text": "别心软。这行里心软的人，货和命一起丢。", "color": "#8FBCFA" }
+          ]
+        },
+        {
+          "id": "a2_patrol_take",
+          "trigger": "contract_iron_patrol",
+          "lines": [
+            { "who": "赫连铎", "text": "巡防合同。清掉这片空域，你的登记编号会好看一点。", "color": "#B9C3CE" },
+            { "who": "星盒", "text": "他连一句夸奖都要按条例写。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a2_scrap_take",
+          "trigger": "contract_free_scrap",
+          "lines": [
+            { "who": "老鸦", "text": "九十个呼吸，别把追兵引过来，剩下的归你。", "color": "#9E99A8" },
+            { "who": "星盒", "text": "这是我第一次听见有人把「活着」叫成一份工作。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a2_done_guild",
+          "trigger": "done_guild_convoy",
+          "lines": [
+            { "who": "温叙", "text": "三艘货驳都到了。商盟记你一次。", "color": "#70D6B4" },
+            { "who": "星盒", "text": "星约那边的价码，从今天起要打折了。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a2_done_pact",
+          "trigger": "done_pact_raid",
+          "lines": [
+            { "who": "沙伊", "text": "货到手。商盟会查是谁动的手——他们查不到。", "color": "#8FBCFA" },
+            { "who": "星盒", "text": "他们查得到。只是不会信。", "color": "#6FE3FF" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "act1c",
+      "title": "第一幕 · 缺页",
+      "objective": "把已经恢复的索引页读一遍",
+      "nodes": [
+        {
+          "id": "a3_index",
+          "trigger": "dock",
+          "requires": "a2_board",
+          "fragment": "frag_k7",
+          "lines": [
+            { "who": "星盒", "text": "索引重建完了。缺页不是损坏——把页抽走的人，顺手删了权限记录。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "机库里按 O 能翻已经恢复的页。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "看完告诉我，你信哪一页。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_manifest",
+          "trigger": "done_guild_convoy",
+          "requires": "a2_board",
+          "fragment": "frag_manifest",
+          "lines": [
+            { "who": "温叙", "text": "货单副本给你。箱子上写的是农机，别问里面是什么。", "color": "#70D6B4" },
+            { "who": "星盒", "text": "收货方被涂改过两次。最后那笔写的是「凭单交付」。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_ledger",
+          "trigger": "done_pact_raid",
+          "requires": "a2_board",
+          "fragment": "frag_pact_ledger",
+          "lines": [
+            { "who": "沙伊", "text": "账给你看一眼，免得以后你说我少付。", "color": "#8FBCFA" },
+            { "who": "星盒", "text": "同一批货，两边都记了「付清」。只有那趟船，谁都没打算让它到。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_ally",
+          "trigger": "ally_escort",
+          "requires": "a3_index",
+          "lines": [
+            { "who": "星盒", "text": "两艘船压在我前面。不是编队——是别人派来的。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "关系条上那个数字，原来是能换成船的。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "别把它们当僚机用。它们不归我管，只归那家的人管。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_patrol",
+          "trigger": "hostile_patrol",
+          "requires": "a3_index",
+          "lines": [
+            { "who": "星盒", "text": "有人来找我了。没有编号，也没有广播——他们不想让这事留档。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "打掉它们，账上不会多任何东西。但他们会知道我在哪。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_tower",
+          "trigger": "tower_archive",
+          "requires": "a3_index",
+          "lines": [
+            { "who": "星盒", "text": "有人在替我找页。白塔的校勘员在每一处缺口旁边都做了记号。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "他们不催，也不问价钱。只是把灯留在那里，等我想起来。", "color": "#6FE3FF" }
+          ]
+        },
+        {
+          "id": "a3_free",
+          "trigger": "free_outlaw",
+          "requires": "a3_index",
+          "lines": [
+            { "who": "星盒", "text": "频道里有人笑了一声。毁约的人，他们那儿有活。", "color": "#6FE3FF" },
+            { "who": "星盒", "text": "无籍团不问我是谁。他们只问，我肯不肯把东西捡回来。", "color": "#6FE3FF" }
+          ]
+        }
+      ]
+    }
+  ]
+}

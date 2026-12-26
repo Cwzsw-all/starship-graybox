@@ -1,0 +1,28 @@
+{
+    "ships": [
+        {
+            "id": "bulwark",
+            "prefab": "Assets/Art/Ships/PF_Ship_bulwark.prefab"
+        },
+        {
+            "id": "dawnstar",
+            "prefab": "Assets/Art/Ships/PF_Ship_dawnstar.prefab"
+        },
+        {
+            "id": "daybreak",
+            "prefab": "Assets/Art/Ships/PF_Ship_daybreak.prefab"
+        },
+        {
+            "id": "spearhead",
+            "prefab": "Assets/Art/Ships/PF_Ship_spearhead.prefab"
+        },
+        {
+            "id": "swarm",
+            "prefab": "Assets/Art/Ships/PF_Ship_swarm.prefab"
+        },
+        {
+            "id": "titan",
+            "prefab": "Assets/Art/Ships/PF_Ship_titan.prefab"
+        }
+    ]
+}

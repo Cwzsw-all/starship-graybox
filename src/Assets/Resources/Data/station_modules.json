@@ -1,0 +1,90 @@
+{
+  "stationModules": [
+    {
+      "id": "platform",
+      "displayName": "空间站平台",
+      "category": "structure",
+      "fragmentCost": 5,
+      "alloyCost": 0,
+      "buildSeconds": 30,
+      "outputAlloy": 0,
+      "hullBonus": 600,
+      "shieldBonus": 0,
+      "weaponDamage": 0,
+      "weaponRange": 700,
+      "weaponInterval": 1.1,
+      "requires": [],
+      "description": "扩建停靠平台，空间站结构强度 +600"
+    },
+    {
+      "id": "refinery",
+      "displayName": "合金加工厂",
+      "category": "industry",
+      "fragmentCost": 8,
+      "alloyCost": 0,
+      "buildSeconds": 45,
+      "outputAlloy": 6,
+      "hullBonus": 0,
+      "shieldBonus": 0,
+      "weaponDamage": 0,
+      "weaponRange": 700,
+      "weaponInterval": 1.1,
+      "requires": [],
+      "description": "每个结算周期产出 6 合金，并解锁碎片兑换合金"
+    },
+    {
+      "id": "shipyard",
+      "displayName": "舰船建造厂",
+      "category": "military",
+      "fragmentCost": 12,
+      "alloyCost": 60,
+      "buildSeconds": 60,
+      "outputAlloy": 0,
+      "hullBonus": 0,
+      "shieldBonus": 0,
+      "weaponDamage": 0,
+      "weaponRange": 700,
+      "weaponInterval": 1.1,
+      "requires": [
+        "platform"
+      ],
+      "description": "解锁舰船建造与改装（停靠后可打开改造界面）"
+    },
+    {
+      "id": "weapon",
+      "displayName": "空间站武器模块",
+      "category": "military",
+      "fragmentCost": 10,
+      "alloyCost": 40,
+      "buildSeconds": 50,
+      "outputAlloy": 0,
+      "hullBonus": 0,
+      "shieldBonus": 0,
+      "weaponDamage": 26,
+      "weaponRange": 700,
+      "weaponInterval": 1.1,
+      "requires": [
+        "platform"
+      ],
+      "description": "加装自动炮塔，攻击 700m 内的敌舰"
+    },
+    {
+      "id": "shield",
+      "displayName": "空间站护盾模块",
+      "category": "defense",
+      "fragmentCost": 15,
+      "alloyCost": 80,
+      "buildSeconds": 70,
+      "outputAlloy": 0,
+      "hullBonus": 0,
+      "shieldBonus": 800,
+      "weaponDamage": 0,
+      "weaponRange": 700,
+      "weaponInterval": 1.1,
+      "requires": [
+        "platform"
+      ],
+      "description": "空间站护盾 +800，脱战后自动回复"
+    }
+  ]
+}

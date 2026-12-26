@@ -1,0 +1,76 @@
+{
+  "weapons": [
+    {
+      "id": "pulse",
+      "displayName": "脉冲炮",
+      "damage": 16.0,
+      "fireInterval": 0.10,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    },
+    {
+      "id": "lance",
+      "displayName": "长矛速射炮",
+      "damage": 22.0,
+      "fireInterval": 0.13,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    },
+    {
+      "id": "guardian",
+      "displayName": "壁垒重炮",
+      "damage": 28.0,
+      "fireInterval": 0.16,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    },
+    {
+      "id": "titan",
+      "displayName": "泰坦主炮",
+      "damage": 40.0,
+      "fireInterval": 0.20,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    },
+    {
+      "id": "swarm",
+      "displayName": "蜂群散射炮",
+      "damage": 14.0,
+      "fireInterval": 0.08,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    },
+    {
+      "id": "dawn",
+      "displayName": "破晓突击炮",
+      "damage": 34.0,
+      "fireInterval": 0.15,
+      "projectileSpeed": 900.0,
+      "projectileLife": 5.0,
+      "spread": 0.0018,
+      "convergence": 350.0,
+      "aimAssistRadius": 7.0,
+      "aimAssistRange": 600.0
+    }
+  ]
+}

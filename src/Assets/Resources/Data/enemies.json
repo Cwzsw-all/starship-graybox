@@ -1,0 +1,115 @@
+{
+  "enemies": [
+    {
+      "id": "scout",
+      "displayName": "无人机",
+      "weapon": "burst",
+      "maxHealth": 100.0,
+      "speed": 72.0,
+      "acceleration": 40.0,
+      "standoff": 165.0,
+      "heightOffset": 10.0,
+      "retargetInterval": 1.2,
+      "range": 320.0,
+      "damage": 12.0,
+      "fireInterval": 3.0,
+      "projectileSpeed": 220.0,
+      "projectileLife": 4.0,
+      "aimJitter": 1.2,
+      "chargeTime": 1.6,
+      "burstShots": 3,
+      "shotInterval": 0.12,
+      "cooldown": 3.4,
+      "spread": 0.022,
+      "modelId": "scout",
+      "length": 7.0
+    },
+    {
+      "id": "corvette",
+      "displayName": "护卫舰",
+      "weapon": "burst",
+      "maxHealth": 180.0,
+      "speed": 24.0,
+      "acceleration": 30.0,
+      "standoff": 210.0,
+      "heightOffset": 16.0,
+      "retargetInterval": 1.4,
+      "range": 360.0,
+      "damage": 9.0,
+      "fireInterval": 2.6,
+      "projectileSpeed": 230.0,
+      "projectileLife": 4.0,
+      "aimJitter": 1.0,
+      "chargeTime": 1.6,
+      "burstShots": 3,
+      "shotInterval": 0.12,
+      "cooldown": 2.8,
+      "spread": 0.018,
+      "modelId": "titan",
+      "length": 12.0
+    },
+    {
+      "id": "cruiser",
+      "displayName": "重型巡洋舰",
+      "weapon": "heavy",
+      "maxHealth": 520.0,
+      "speed": 14.0,
+      "acceleration": 9.0,
+      "standoff": 230.0,
+      "heightOffset": 22.0,
+      "retargetInterval": 1.6,
+      "range": 420.0,
+      "damage": 14.0,
+      "fireInterval": 0.0,
+      "projectileSpeed": 240.0,
+      "projectileLife": 4.0,
+      "aimJitter": 0.6,
+      "chargeTime": 2.4,
+      "burstShots": 3,
+      "shotInterval": 0.12,
+      "cooldown": 3.4,
+      "spread": 0.022,
+      "modelId": "daybreak",
+      "length": 52.0
+    }
+  ],
+  "stages": [
+    {
+      "label": "T1",
+      "killsRequired": 0,
+      "droneCount": 4,
+      "heavyCount": 0,
+      "healthMultiplier": 1.0,
+      "damageMultiplier": 0.65,
+      "corvetteCount": 0
+    },
+    {
+      "label": "T2",
+      "killsRequired": 2,
+      "droneCount": 6,
+      "heavyCount": 0,
+      "healthMultiplier": 1.3,
+      "damageMultiplier": 0.9,
+      "corvetteCount": 1
+    },
+    {
+      "label": "T3",
+      "killsRequired": 4,
+      "droneCount": 6,
+      "heavyCount": 1,
+      "healthMultiplier": 1.7,
+      "damageMultiplier": 1.25,
+      "corvetteCount": 1
+    },
+    {
+      "label": "T4",
+      "killsRequired": 5,
+      "droneCount": 6,
+      "heavyCount": 2,
+      "healthMultiplier": 2.2,
+      "damageMultiplier": 1.4,
+      "corvetteCount": 2
+    }
+  ]
+}
+

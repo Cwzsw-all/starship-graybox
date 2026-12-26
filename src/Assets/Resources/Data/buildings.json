@@ -1,0 +1,64 @@
+{
+  "buildings": [
+    {
+      "id": "mine",
+      "displayName": "采矿站",
+      "category": "industry",
+      "fragmentCost": 80,
+      "alloyCost": 60,
+      "buildSeconds": 30,
+      "outputFragments": 0,
+      "outputAlloy": 4,
+      "maxLevel": 3,
+      "description": "持续产出合金"
+    },
+    {
+      "id": "refinery",
+      "displayName": "精炼厂",
+      "category": "industry",
+      "fragmentCost": 120,
+      "alloyCost": 90,
+      "buildSeconds": 45,
+      "outputFragments": 0,
+      "outputAlloy": 8,
+      "maxLevel": 3,
+      "description": "提高合金产出效率"
+    },
+    {
+      "id": "shipyard",
+      "displayName": "轨道船坞",
+      "category": "military",
+      "fragmentCost": 200,
+      "alloyCost": 150,
+      "buildSeconds": 60,
+      "outputFragments": 0,
+      "outputAlloy": 0,
+      "maxLevel": 1,
+      "description": "解锁该行星的舰船改造与建造"
+    },
+    {
+      "id": "defense",
+      "displayName": "防空炮台",
+      "category": "military",
+      "fragmentCost": 100,
+      "alloyCost": 70,
+      "buildSeconds": 40,
+      "outputFragments": 0,
+      "outputAlloy": 0,
+      "maxLevel": 3,
+      "description": "提升殖民地防御，减少袭击损失"
+    },
+    {
+      "id": "habitat",
+      "displayName": "殖民舱",
+      "category": "civil",
+      "fragmentCost": 90,
+      "alloyCost": 50,
+      "buildSeconds": 35,
+      "outputFragments": 2,
+      "outputAlloy": 0,
+      "maxLevel": 3,
+      "description": "提供人口上限并产出少量碎片"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "ships": [
+    {
+      "id": "dawnstar",
+      "displayName": "晨星级 护卫舰",
+      "shortName": "晨星级",
+      "rarity": "普通",
+      "weight": 40,
+      "maxSpeed": 96.0,
+      "maxShield": 90.0,
+      "maxHull": 90.0,
+      "visualScale": 0.9,
+      "perk": "高速拦截",
+      "weapon": "pulse"
+    },
+    {
+      "id": "spearhead",
+      "displayName": "长矛级 驱逐舰",
+      "shortName": "长矛级",
+      "rarity": "普通",
+      "weight": 26,
+      "maxSpeed": 84.0,
+      "maxShield": 115.0,
+      "maxHull": 110.0,
+      "visualScale": 1.0,
+      "perk": "均衡火力",
+      "weapon": "lance"
+    },
+    {
+      "id": "bulwark",
+      "displayName": "壁垒级 巡洋舰",
+      "shortName": "壁垒级",
+      "rarity": "稀有",
+      "weight": 14,
+      "maxSpeed": 70.0,
+      "maxShield": 175.0,
+      "maxHull": 145.0,
+      "visualScale": 1.15,
+      "perk": "重装护盾",
+      "weapon": "guardian"
+    },
+    {
+      "id": "titan",
+      "displayName": "泰坦级 战列舰",
+      "shortName": "泰坦级",
+      "rarity": "史诗",
+      "weight": 5,
+      "maxSpeed": 60.0,
+      "maxShield": 250.0,
+      "maxHull": 205.0,
+      "visualScale": 3.6,
+      "perk": "主炮齐射",
+      "weapon": "titan"
+    },
+    {
+      "id": "swarm",
+      "displayName": "蜂群级 护卫舰",
+      "shortName": "蜂群级",
+      "rarity": "普通",
+      "weight": 22,
+      "maxSpeed": 112.0,
+      "maxShield": 70.0,
+      "maxHull": 75.0,
+      "visualScale": 0.8,
+      "perk": "蜂群突袭",
+      "weapon": "swarm"
+    },
+    {
+      "id": "daybreak",
+      "displayName": "破晓级 突击舰",
+      "shortName": "破晓级",
+      "rarity": "稀有",
+      "weight": 10,
+      "maxSpeed": 88.0,
+      "maxShield": 105.0,
+      "maxHull": 120.0,
+      "visualScale": 1.05,
+      "perk": "突击火力",
+      "weapon": "dawn"
+    }
+  ]
+}
